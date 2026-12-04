@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daksh Nagare's student developer portfolio showcasing skills, projects, education and contact information.">
+  <meta name="theme-color" content="#0b1724">
+  <title>Daksh Nagare | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Daksh Nagare home"><span class="brand-mark">D</span> daksh<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" aria-current="page">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+        <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Computer Engineering Student</p>
+          <h1>Building ideas into <span class="gradient-text">digital experiences.</span></h1>
+          <p class="hero-intro">Hi, I'm <strong>Daksh Nagare</strong>. I'm a computer engineering student exploring software development, web technologies and practical applications of AI.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#contact">Let's connect</a>
+          </div>
+          <div class="hero-meta">
+            <span><span class="meta-line"></span> Based in Maharashtra, India</span>
+            <span>Open to learning &amp; opportunities</span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Abstract developer illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="code-window">
+            <div class="window-top"><i></i><i></i><i></i><span>developer.js</span></div>
+            <div class="code-lines" aria-hidden="true">
+              <p><b>01</b> <span class="code-purple">const</span> <span class="code-blue">developer</span> = {</p>
+              <p><b>02</b> &nbsp; name: <span class="code-green">'Daksh'</span>,</p>
+              <p><b>03</b> &nbsp; focus: <span class="code-green">'Development'</span>,</p>
+              <p><b>04</b> &nbsp; curious: <span class="code-orange">true</span>,</p>
+              <p><b>05</b> &nbsp; learning: <span class="code-green">'Always'</span></p>
+              <p><b>06</b> };</p>
+              <p class="code-comment">// turning concepts into code</p>
+            </div>
+            <div class="window-bottom"><span class="pulse"></span> Ready to build</div>
+          </div>
+          <span class="float-chip chip-code">{"</>"}</span>
+          <span class="float-chip chip-ai">✳ AI</span>
+          <span class="float-chip chip-star">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="about">
+      <div class="container split-layout">
+        <div class="section-heading">
+          <p class="eyebrow">01 / About</p>
+          <h2>Curious mind.<br><span class="gradient-text">Builder mindset.</span></h2>
+        </div>
+        <div class="about-content">
+          <p class="large-copy">I'm a Computer Engineering student at Sandip Institute of Technology and Research Centre, Nashik, developing my foundation in programming and modern technology.</p>
+          <p>I enjoy learning by building: writing code, experimenting with tools, understanding how systems work and turning ideas into useful projects. I'm currently strengthening my skills in programming, web development and AI-powered tools.</p>
+          <div class="about-stats">
+            <div><strong>01</strong><span>Learn by doing</span></div>
+            <div><strong>02</strong><span>Build with purpose</span></div>
+            <div><strong>03</strong><span>Keep improving</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">02 / What I work with</p>
+          <h2>Skills &amp; technologies</h2>
+          <p class="section-description">Tools and technologies I'm learning and using to bring ideas to life.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Python · C · C++</p><span class="skill-number">01</span></article>
+          <article class="skill-card"><div class="skill-icon">▧</div><h3>Web development</h3><p>HTML5 · CSS3 · JavaScript</p><span class="skill-number">02</span></article>
+          <article class="skill-card"><div class="skill-icon">✳</div><h3>AI &amp; productivity</h3><p>NotebookLM · Claude · AI tools</p><span class="skill-number">03</span></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Tools &amp; platforms</h3><p>VS Code · Git · GitHub</p><span class="skill-number">04</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">03 / Selected work</p>
+          <h2>Projects &amp; experiments</h2>
+          <p class="section-description">A selection of practical projects and experiments. Add your repository links when they are ready to share.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-art art-one"><span class="project-symbol">⌖</span><span class="art-label">COMPUTER VISION</span></div>
+            <div class="project-body"><div class="project-topline"><span>Python · OpenCV</span><span>01</span></div><h3>Gesture-Controlled Mouse</h3><p>A computer-vision experiment using hand landmarks to explore cursor movement and gesture-based interaction.</p><div class="tag-row"><span>MediaPipe</span><span>PyAutoGUI</span><span>OpenCV</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art art-two"><span class="project-symbol">⌁</span><span class="art-label">IOT EXPERIMENT</span></div>
+            <div class="project-body"><div class="project-topline"><span>Embedded systems</span><span>02</span></div><h3>Ultrasonic Distance Sensing</h3><p>An introductory sensor project exploring distance measurement with an ultrasonic sensor, ESP8266 and Arduino IDE.</p><div class="tag-row"><span>ESP8266</span><span>Arduino IDE</span><span>Sensor</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art art-three"><span class="project-symbol">⟨/⟩</span><span class="art-label">WEB DEVELOPMENT</span></div>
+            <div class="project-body"><div class="project-topline"><span>HTML · CSS</span><span>03</span></div><h3>Responsive Portfolio</h3><p>A semantic, accessible portfolio website designed with responsive layouts, reusable CSS variables and theme switching.</p><div class="tag-row"><span>HTML5</span><span>CSS Grid</span><span>Flexbox</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container split-layout education-layout">
+        <div class="section-heading"><p class="eyebrow">04 / Learning journey</p><h2>Education &amp;<br><span class="gradient-text">certifications.</span></h2></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-dot"></span><p class="timeline-date">Currently pursuing</p><h3>Computer Engineering</h3><p>Sandip Institute of Technology and Research Centre, Nashik</p></article>
+          <article class="timeline-item"><span class="timeline-dot"></span><p class="timeline-date">Workshop</p><h3>AI Tools &amp; Claude Workshop</h3><p>be10x — practical exposure to AI tools and productivity workflows.</p></article>
+          <article class="timeline-item"><span class="timeline-dot"></span><p class="timeline-date">Continuous learning</p><h3>Programming &amp; Development</h3><p>Building foundations through coursework, hands-on practice and personal projects.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel">
+        <div><p class="eyebrow">05 / Get in touch</p><h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2><p class="contact-copy">I'm interested in connecting with fellow learners, developers and people working on interesting ideas.</p></div>
+        <div class="contact-actions">
+          <!-- Replace the email and profile links below with your public details. -->
+          <a class="button button-primary" href="mailto:your.email@example.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <p class="form-note">Update the placeholder email and social links with your own profile URLs.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">D</span> daksh<span class="brand-dot">.</span></a><p>Designed &amp; built with curiosity. © <span id="year"></span> Daksh Nagare.</p><a href="#home" class="back-top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
